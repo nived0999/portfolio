@@ -1,0 +1,23 @@
+.subdiv{
+    display: flex;
+}
+.indi{
+    padding-right: 10px;
+    color: aliceblue;
+}
+.mydiv{
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    height: 50px; 
+    background-color: black;
+}
+.myimg{
+    height: 180px; 
+    width: 280px; 
+    object-fit: contain;
+    transition: transform 0.5s;
+}
+.myimg:hover{
+    transform: scale(1.5);
+}
